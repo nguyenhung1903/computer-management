@@ -1,0 +1,14 @@
+[submodule "monitorClientService"]
+	path = monitorClientService
+	url = https://github.com/nguyenhung1903/computer_monitor_client_service.git
+    branch = main
+
+[submodule "ComputerManagement"]
+	path = computerManagement
+	url = https://github.com/nguyenhung1903/computer-managemnet-hw.git
+    branch = master
+
+[submodule "ESP32C3-PC-Controller"]
+	path = esp32-controller-device
+	url = https://github.com/nguyenhung1903/ESP32C3-PC-Controller.git
+    branch = master
